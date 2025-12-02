@@ -1,13 +1,17 @@
-import { create, defaults, router } from 'json-server'
+import jsonServer from 'json-server'
 import cors from 'cors'
 
-const server = create()
-const middlewares = defaults()
-const routes = router('db.json')
+// Create JSON Server instance
+const server = jsonServer.create()
+const middlewares = jsonServer.defaults()
+const routes = jsonServer.router('db.json')
 
-server.use(cors())        // ✅ enable CORS
+// Enable CORS so your React app can call this server
+server.use(cors())
 server.use(middlewares)
 server.use(routes)
+
+// Run JSON Server on http://localhost:5000
 server.listen(5000, () => {
   console.log('JSON Server running at http://localhost:5000')
 })

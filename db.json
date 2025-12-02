@@ -1,58 +1,72 @@
 {
   "resumes": [
     {
-      "id": "a4e9",
-      "name": "goutham",
-      "email": "luckygoutham93@gmail.com",
-      "phone": "6303129580",
-      "education": "B.Tech",
-      "experience": "projects and internships",
-      "skills": "C++,React"
-    },
+      "name": "Naga Viraj Borusu",
+      "title": "fcvbjml,",
+      "phone": "09955499773",
+      "email": "hgbvs",
+      "linkedin": "hhnbgfc",
+      "github": "gbdsc",
+      "website": "gbvfc",
+      "location": "hgbfc",
+      "summary": " rgdsak;s\n wrw vmiiz",
+      "skills": {
+        "programming": "",
+        "frameworks": "g grecxs",
+        "databases": "",
+        "tools": " gd",
+        "softskills": "hngb vdc"
+      },
+      "experience": [
+        {
+          "title": "",
+          "company": "g fdcs",
+          "location": "",
+          "duration": "rgbefb c",
+          "details": "g hgbvdc  gbv "
+        }
+      ],
+      "projects": [
+        {
+          "name": " hgbdjkm",
+          "stack": "",
+          "description": "",
+          "link": ""
+        },
+        {
+          "name": "",
+          "stack": "",
+          "description": "",
+          "link": ""
+        }
+      ],
+      "education": [
+        {
+          "degree": "yuubj,m ",
+          "institution": "",
+          "duration": "",
+          "cgpa": ""
+        }
+      ],
+      "certifications": [],
+      "achievements": [
+        "kj ,"
+      ],
+      "volunteer": [],
+      "languages": "english",
+      "userId": 1,
+      "template": "modern",
+      "savedAt": "2025-12-02T17:10:55.294Z",
+      "id": 1
+    }
+  ],
+  "users": [
     {
-      "id": "8982",
-      "name": "goutham",
-      "email": "luckygoutham93@gmail.com",
-      "phone": "6303129580",
-      "education": "B.Tech",
-      "experience": "internship and projects",
-      "skills": "C++,React"
-    },
-    {
-      "id": "0707",
-      "name": "goutham",
-      "email": "luckygoutham93@gmail.com",
-      "phone": "6303129580",
-      "education": "B.Tech",
-      "experience": "Real and usable projects",
-      "skills": "C++,React"
-    },
-    {
-      "id": "0324",
-      "name": "goutham",
-      "email": "luckygoutham93@gmail.com",
-      "phone": "6303129580",
-      "education": "B.Tech in SRM University",
-      "experience": "React Project",
-      "skills": "C++,React"
-    },
-    {
-      "id": "2c3b",
-      "name": "goutham",
-      "email": "luckygoutham93@gmail.com",
-      "phone": "6303129580",
-      "education": "B.Tech in SRM AP",
-      "experience": "resume builder project using react",
-      "skills": "C++,React"
-    },
-    {
-      "id": "9748",
-      "name": "goutham",
-      "email": "luckygoutham93@gmail.com",
-      "phone": "6303129580",
-      "education": "B.Tech in SRM AP",
-      "experience": "resume builder project using react",
-      "skills": "C++,React"
+      "name": "Viraj Borusu",
+      "email": "nagavirajborusu@gmail.com",
+      "password": "jaihind",
+      "createdAt": "2025-12-02T16:33:09.069Z",
+      "id": 1
     }
   ]
 }
